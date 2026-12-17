@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-feature android:name="android.hardware.microphone" android:required="false" />
+  <queries>
+    <package android:name="io.github.sds100.keymapper" />
+    <package android:name="com.topjohnwu.magisk" />
+    <package android:name="io.github.vvb2060.magisk" />
+    <package android:name="io.github.huskydg.magisk" />
+    <package android:name="me.weishu.kernelsu" />
+    <package android:name="me.bmax.apatch" />
+    <package android:name="org.lsposed.manager" />
+    <package android:name="de.robv.android.xposed.installer" />
+    <package android:name="moe.shizuku.privileged.api" />
+    <package android:name="com.saurik.substrate" />
+    <package android:name="eu.chainfire.supersu" />
+    <package android:name="com.koushikdutta.superuser" />
+    <package android:name="com.noshufou.android.su" />
+    <package android:name="com.thirdparty.superuser" />
+    <package android:name="com.devadvance.rootcloak" />
+    <package android:name="com.chelpus.lackypatch" />
+    <package android:name="com.dimonvideo.luckypatch" />
+  </queries>
+  <application android:label="@string/app_name" android:icon="@mipmap/app_icon" android:allowBackup="false" android:extractNativeLibs="true">
+    <activity android:name="com.unity3d.player.UnityPlayerActivity"
+              android:theme="@style/UnityThemeSelector"
+              android:screenOrientation="landscape"
+              android:launchMode="singleTask"
+              android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|density"
+              android:resizeableActivity="false"
+              android:excludeFromRecents="false"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+    </activity>
+  </application>
+</manifest>

@@ -1,0 +1,6 @@
+<linker>
+  <!-- Photon finds [PunRPC] methods and its serializers by reflection; keep them when the build strips unused code. -->
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+  <assembly fullname="PhotonUnityNetworking" preserve="all"/>
+  <assembly fullname="PhotonRealtime" preserve="all"/>
+</linker>
